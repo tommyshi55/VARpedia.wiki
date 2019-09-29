@@ -11,4 +11,4 @@ Minor features include:
 * Built-in video player.
 
 Additional features coming in V2.0 
-(ability to rearrange audio clips and more...)
+(ability to rearrange audio clips and much more...)
