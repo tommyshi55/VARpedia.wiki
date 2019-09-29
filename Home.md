@@ -10,4 +10,4 @@ Minor features include:
 * Customisability of the Wikipedia search results.
 * Built-in video player.
 
-Additional features coming in V2.0
+Additional features coming in V2.0 (ability to rearrange audio clips and more...)
