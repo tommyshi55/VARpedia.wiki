@@ -1,7 +1,7 @@
 Welcome to the VARpedia wiki!
 
-VARpedia v1.0 is a VARK tool for Wikipedia. The main focus of the tool is providing a different viewing experience for a Wikipedia search.
-
+VARpedia is a VARK tool for Wikipedia. The main focus of the tool is providing a different viewing experience for a Wikipedia search.
+## v1.0
 The main defining features of VARpedia tool include:
 * Text to Speech (Up to three different voices to choose from).
 * Visual representation of a search term in pictures.
