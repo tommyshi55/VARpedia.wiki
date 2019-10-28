@@ -1,4 +1,4 @@
-Welcome to the VARpedia wiki!
+### Welcome to the VARpedia wiki!
 
 VARpedia is a VARK tool for Wikipedia. The main focus of the tool is providing a different viewing experience for a Wikipedia search.
 # Change Log
